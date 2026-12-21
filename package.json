@@ -1,0 +1,21 @@
+{
+  "name": "town-js",
+  "version": "1.0.0",
+  "description": "Local JavaScript DSA practice workbench with 30 independent Node.js-executed exercises (HTML, CSS, Vanilla JS, Node.js).",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "keywords": [
+    "javascript",
+    "dsa",
+    "practice",
+    "nodejs",
+    "algorithms",
+    "vanilla-js"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
