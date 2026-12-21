@@ -1,284 +1,339 @@
-# Town JavaScript (Town JS)
+<div align="center">
 
-> A minimal, zero-dependency local JavaScript (ES6+) compiler and DSA practice workbench built with HTML, CSS, Vanilla JS, and Node.js — featuring topic/difficulty folders, auto-numbered files, folder locking, auto-save, and live output.
+# ⚡ Town JavaScript (`Town JS`)
 
-**Tags:** `javascript` `nodejs` `dsa` `es6` `vanilla-js` `code-editor` `practice` `compiler`
+### A Minimal, Zero-Dependency Local JavaScript (ES6+) Compiler & DSA Practice Workbench
 
-**Town JavaScript** (**Town JS** in short) is a simple, personal **local JavaScript compiler and DSA practice workbench** that runs right on your computer.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript ES6+](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-007ACC?style=for-the-badge)
+![License: MIT](https://img.shields.io/badge/License-MIT-4B5563?style=for-the-badge)
 
-It is built using **only**:
-- **HTML**
-- **CSS**
-- **Vanilla JavaScript**
-- **Node.js** (built-in modules only — no React, no frameworks, no extra packages needed)
+![Last Commit](https://img.shields.io/github/last-commit/khanriyaz617/town_js?style=flat-square&color=3fb950)
+![Repo Size](https://img.shields.io/github/repo-size/khanriyaz617/town_js?style=flat-square&color=007acc)
+![GitHub Stars](https://img.shields.io/github/stars/khanriyaz617/town_js?style=flat-square&color=f7df1e)
+![Issues](https://img.shields.io/github/issues/khanriyaz617/town_js?style=flat-square&color=e5b567)
 
-Think of it like a clean, fast, offline **online JavaScript compiler** combined with a simple file organizer for your coding practice.
+<p>
+  <a href="#-quick-start">Quick Start</a> •
+  <a href="#-features">Features</a> •
+  <a href="#-how-it-works">How It Works</a> •
+  <a href="#-keyboard-shortcuts">Shortcuts</a> •
+  <a href="#-project-structure">Structure</a> •
+  <a href="#-troubleshooting--faq">FAQ</a> •
+  <a href="#-github-workflow">GitHub</a>
+</p>
+
+</div>
 
 ---
 
-## Table of Contents
+> **Town JavaScript (Town JS)** gives you the speed of an online JavaScript compiler with the control of a local VS Code-inspired workspace — built with **only HTML, CSS, Vanilla JavaScript, and Node.js built-in modules**. No React, no build tools, no database, and zero `npm` packages to install.
 
-1. [What You Need First](#1-what-you-need-first)
-2. [How to Install & Run](#2-how-to-install--run)
-3. [All Features Explained Simply](#3-all-features-explained-simply)
-4. [Keyboard Shortcuts](#4-keyboard-shortcuts)
-5. [Folder Structure](#5-folder-structure)
-6. [Common Problems & Easy Fixes](#6-common-problems--easy-fixes)
-7. [How to Push Your Code to GitHub](#7-how-to-push-your-code-to-github)
-8. [Safety Notes](#8-safety-notes)
+**Discoverability Tags:** `javascript` `nodejs` `dsa` `data-structures` `algorithms` `es6` `vanilla-js` `html5` `css3` `code-editor` `javascript-compiler` `local-compiler` `coding-practice` `beginner-friendly` `zero-dependencies`
 
 ---
 
-## 1. What You Need First
+## ✨ Why Town JS?
 
-You only need **Node.js** installed on your computer (version **16 or newer**; version **18+** is recommended).
+| Benefit | Town JS | Typical Online Compilers |
+| :--- | :---: | :---: |
+| **Works 100% offline on your machine** | ✅ | ❌ |
+| **Real Node.js runtime (no browser `eval()`)** | ✅ | ⚠️ Varies |
+| **Saves every solution as a real `.js` / `.mjs` file** | ✅ | ❌ |
+| **Organize by Topic → Easy / Medium / Hard** | ✅ | ❌ |
+| **Auto-numbered files (`01_`, `11_`, …) & live counts** | ✅ | ❌ |
+| **Folder Focus Lock (persists on refresh)** | ✅ | ❌ |
+| **Zero external dependencies or accounts** | ✅ | ❌ |
 
-To check if Node.js is installed, open your terminal and type:
+---
+
+## 📋 Prerequisites
+
+You only need **Node.js** (**v16+**; **v18+** recommended). Check your version:
 
 ```bash
 node -v
 ```
 
-If you see something like `v18.20.4` or `v20.x.x`, you are ready!
-If not, download and install the LTS version from [https://nodejs.org/](https://nodejs.org/).
+Don't have Node.js yet? Download the LTS installer from **[nodejs.org](https://nodejs.org/)**.
 
 ---
 
-## 2. How to Install & Run
+## 🚀 Quick Start
 
-Follow these 4 simple steps:
+Get up and running in 4 simple steps:
 
-### Step 1: Clone the repository
+### 1. Clone the repository
 ```bash
 git clone https://github.com/khanriyaz617/town_js.git
 cd town_js
 ```
 
-### Step 2: Run `npm install`
+### 2. Install (zero dependencies — instant)
 ```bash
 npm install
 ```
-*(This project has zero external dependencies, so this finishes almost instantly.)*
 
-### Step 3: Start the local server
+### 3. Start the local Node.js server
 ```bash
 npm start
 ```
+
 You should see:
 ```text
 Town JS running at http://localhost:3000 (Node.js v18.20.4)
 Questions directory: <path-to>/town_js/questions
 ```
 
-### Step 4: Open it in your browser
-Go to:
-```text
-http://localhost:3000
-```
+### 4. Open in your browser
+Visit **[http://localhost:3000](http://localhost:3000)** and start coding!
 
-> **Important:** Always open **`http://localhost:3000`** while `npm start` is running.
-> Do **not** double-click `index.html` or open it through Apache/PHP — the **Run** button needs the Node.js server to execute your JavaScript files.
+> **Important:** Always open `http://localhost:3000` while `npm start` is running. Opening `index.html` directly (`file://`) or through Apache/PHP will **not** connect to the Node.js runner.
 
-### Optional: Use a different port
-If port `3000` is busy, run:
-```bash
-PORT=3001 npm start
-```
-Then open `http://localhost:3001`.
+<details>
+<summary><strong>⚙️ Need a custom port or want to stop the server?</strong></summary>
 
-### How to stop the server
-Go back to the terminal where `npm start` is running and press **`Ctrl + C`**.
+<br>
+
+- **Run on another port** (useful if `3000` is busy):
+  ```bash
+  PORT=3001 npm start
+  ```
+  Then open **[http://localhost:3001](http://localhost:3001)**.
+- **Stop the server:** Press **`Ctrl + C`** in the terminal where `npm start` is running.
+
+</details>
 
 ---
 
-## 3. All Features Explained Simply
+## 🔥 Features
 
-### Clean, Simple Workspace
-- **Left Sidebar (`FILES`)**: Shows all your topic folders, difficulty folders (`easy`, `medium`, `hard`), and `.js` / `.mjs` files.
-- **Code Editor**: A clean, empty JavaScript editor with line numbers and syntax highlighting. No pre-filled code snippets — you write everything yourself.
-- **OUTPUT Window**: Shows the real result printed by Node.js (`console.log(...)`) and any errors.
-- **Resizable Layout**: Drag the thin horizontal line between the Code Editor and the **OUTPUT** window up or down to make either panel bigger. Your size preference is remembered automatically.
+### 1. Clean Compiler-First Interface
+- **Left Sidebar (`FILES`)** — Recursive folder tree organized by **topic → difficulty (`easy` / `medium` / `hard`)**.
+- **Code Editor** — Empty canvas with synced line numbers, ES6+ syntax highlighting, and smart auto-indentation. No pre-filled snippets — you write every line yourself.
+- **OUTPUT Console** — Live `stdout`, `stderr`, exit code, execution mode (`ESM` when auto-detected), and execution time in milliseconds.
+- **Resizable Split View** — Drag the horizontal divider between the Editor and **OUTPUT** panel to resize; your layout is saved automatically.
 
-### Folders Organized by Topic → Difficulty
-Every practice topic has its own folder inside `questions/`:
-```text
-questions/nested-loop/easy/
-questions/nested-loop/medium/
-questions/nested-loop/hard/
-```
-Each difficulty folder starts counting fresh from **`01`** (`01-...`, `02-...`, ..., `10-...`).
+### 2. Smart Folder & File Organization
+- **Live Recursive Counts** — Every subfolder displays its file count (e.g., `easy: 10`), and every parent topic folder displays the **total** count across all subfolders (e.g., `nested-loop: 30`). Counts update instantly when you add files.
+- **Fresh Numbering per Folder** — Each difficulty folder (`easy`, `medium`, `hard`) starts cleanly at `01`.
+- **Create New Folders (`+ Folder`)** — Add a new topic folder (with an optional checkbox to auto-create `easy/`, `medium/`, and `hard/` subfolders) or a nested subfolder inside any existing folder. Spaces are converted to hyphens (`two pointers` → `two-pointers`).
+- **Create New Files (`+ File`)** — Hover any folder row and click **`+`** (or click **`+ File`** in the header):
+  - **Spaces automatically become underscores (`_`)**.
+  - **The next sequence number is automatically prefixed** (`01_`, `02_`, …, `11_`).
+  - **Live path preview** shows the exact filename before you create it.
+  - Supports both **`.js`** and **`.mjs`** files.
 
-### Live File Counts on Every Folder
-Every folder in the left sidebar shows a small count badge:
-- A subfolder like `easy`, `medium`, or `hard` shows how many `.js` / `.mjs` files are inside it (for example: `10`).
-- A parent folder like `nested-loop` shows the **total** of all files inside all of its subfolders (for example: `30`).
-- Whenever you create a new file, both the subfolder count and parent folder count increase automatically.
+  | Folder | Existing Files | You Type | Created File |
+  | :--- | :---: | :--- | :--- |
+  | `nested-loop/easy` | `10` | `two sum` | `questions/nested-loop/easy/11_two_sum.js` |
+  | `array/easy` | `0` | `find max` | `questions/array/easy/01_find_max.js` |
+  | `array/medium` | `1` | `02 rotate array` | `questions/array/medium/02_rotate_array.js` |
 
-### Create a New Folder (`+ Folder`)
-1. Click **`+ Folder`** at the top of the left sidebar (or hover over any existing folder and click the **new subfolder** icon).
-2. Choose where to put it:
-   - `questions/ (new topic)` for a brand-new topic (like `array` or `strings`).
-   - Or choose any existing folder to make a subfolder inside it.
-3. Type the folder name (spaces are automatically turned into hyphens, e.g. `two pointers` → `two-pointers`).
-4. For a new topic folder, you can leave the checkbox ticked to **automatically create `easy/`, `medium/`, and `hard/` subfolders**.
-5. Click **Create Folder**.
+### 3. Focus Mode: Folder Lock & Smart Refresh
+- **Lock Any Folder** — Hover a folder and click the **lock icon** to collapse and lock it.
+  - Locked folders display a persistent amber padlock, dim out, block accidental expansion, and hide their **add** buttons.
+  - Lock state persists across page refreshes (saved in both `localStorage` and `data/progress.json`).
+  - Click the amber padlock again to unlock instantly.
+- **Clean Refresh State** — Every refresh starts with **all folders collapsed**, automatically expands **only** the parent chain of your active open file, and highlights/scrolls that file into view.
 
-### Create a New JS File (`+ File`)
-1. Click **`+ File`** at the top of the left sidebar (or hover over any folder and click the **`+`** icon on that row).
-2. Pick or type the folder path (for example `nested-loop/easy`).
-3. Type a file name (you don't need to type the number or `.js` — Town JS adds them for you!).
-   - **Spaces automatically become underscores (`_`)**.
-   - **The next file number is automatically added in front**.
-   - **Example:** If `nested-loop/easy` already has 10 files and you type `two sum`, Town JS creates:
-     ```text
-     questions/nested-loop/easy/11_two_sum.js
-     ```
-   - **Example:** If a folder is empty and you type `find max`, Town JS creates:
-     ```text
-     01_find_max.js
-     ```
-   - A live preview inside the popup always shows the exact file path before you click **Create File**.
-4. You can also end the name with `.mjs` if you want an explicit ES module file.
+### 4. Auto-Save & Search
+- **Automatic Saving** — Edits save straight to disk as you type and flush automatically before switching files.
+- **Instant Filtering** — Use **`Filter files...`** to search across all folder and file names (locked folders stay shut while filtering).
+- **One-Click Clear** — Separate **Clear** buttons for the editor and the **OUTPUT** console.
 
-### Lock / Unlock Any Folder (Focus Mode)
-Working only on `nested-loop` and don't want to accidentally open `array`?
-1. Hover over any folder in the left sidebar.
-2. Click the small **lock icon** next to the count badge.
-3. The folder immediately **collapses**, dims, and shows an **amber closed padlock** that stays visible.
-   - Clicking a locked folder won't open it.
-   - Adding new files/subfolders inside it is disabled while locked.
-   - It stays locked even when you **refresh the page** (saved in both `localStorage` and `data/progress.json`).
-4. Click the **amber padlock icon** again whenever you want to unlock it.
+### 5. Real Node.js Execution & Full ES6+ Support
 
-### Smart Refresh Behavior
-When you refresh the page:
-- **All folders start collapsed** so the sidebar stays clean.
-- **Only the parent folder(s) of your currently open file expand automatically**, and that open file is highlighted and scrolled into view.
-- If your last open file was inside a folder you locked, Town JS leaves that folder locked and opens the first unlocked file instead.
+<details>
+<summary><strong>Click to view all supported Core JS & ES6+ features</strong></summary>
 
-### Filter / Search Files
-Use the **`Filter files...`** search box at the top of the sidebar to quickly find files or folders by name.
+<br>
 
-### Auto-Save
-- You **don't** have to keep clicking Save! As you type, your code automatically saves directly into its `.js` file on disk after a brief pause.
-- Switching to another file automatically saves your current file first so you never lose work.
-- You can still press **Save** (or `Ctrl + S`) anytime if you want instant confirmation.
-- The **Clear** button in the editor toolbar wipes the current editor text quickly.
-- The **Clear** button in the **OUTPUT** bar clears old console output.
-
-### Real Node.js Execution & Full ES6+ Support
-Your code is executed by **real Node.js** (never browser `eval()`), supporting:
-- **All Core JavaScript**: variables, loops, arrays, objects, recursion, regex, timers, JSON, etc.
-- **Full ES6+ (ES2015–ES2023+)**:
-  - `let` / `const`, arrow functions `() => {}`, template literals `` `hello ${name}` ``
-  - Destructuring, spread/rest (`...`), default parameters
-  - `class`, inheritance (`extends` / `super`), getters/setters, private `#fields`
-  - `Map`, `Set`, `WeakMap`, `WeakSet`, `Symbol`, `BigInt` (`123n`)
-  - `Promise`, `async` / `await`, generators (`function*` / `yield`)
-  - Optional chaining (`?.`), nullish coalescing (`??`), `structuredClone()`, `.at(-1)`
-  - `Proxy` and `Reflect`
-- **Both module styles**:
+- **Variables & Functions:** `let`, `const`, `var`, arrow functions `() => {}`, default/rest parameters
+- **Syntax & Operators:** Template literals, destructuring, spread `...`, optional chaining `?.`, nullish coalescing `??`, numeric separators (`1_000_000`)
+- **OOP:** `class`, `extends`, `super`, `static`, getters/setters, private `#fields`
+- **Collections & Types:** `Map`, `Set`, `WeakMap`, `WeakSet`, `Symbol`, `BigInt` (`123n`), `ArrayBuffer`, `TypedArray`
+- **Async & Meta:** `Promise`, `async`/`await`, top-level `await`, generators (`function*`/`yield`), `Proxy`, `Reflect`, `structuredClone()`, `.at(-1)`
+- **Modules:**
   - Regular `.js` files support CommonJS (`require()` / `module.exports`).
-  - `.js` files that use static ES module `import` / `export` or top-level `await` are **automatically detected and run in ES module mode (`ESM`)**.
-  - `.mjs` files always run as ES modules.
-- **Safety limits**:
-  - Code automatically stops after **5 seconds** if you accidentally write an infinite loop.
-  - Console output is capped at **256 KB** so a huge `console.log` loop won't freeze your browser.
+  - `.js` files using static `import` / `export` or top-level `await` are **auto-detected** and run via `node --input-type=module`.
+  - `.mjs` files run natively as ES modules.
+- **Execution Guards:** Automatic **5-second timeout** (stops infinite loops) and **256 KB output cap**.
+
+</details>
 
 ---
 
-## 4. Keyboard Shortcuts
+## 🧠 How It Works
 
-| Shortcut | What it does |
-| --- | --- |
-| `Ctrl + Enter` *(Mac: `Cmd + Enter`)* | Save and **Run** the current file with Node.js |
-| `Ctrl + S` *(Mac: `Cmd + S`)* | **Save** the current file |
-| `Tab` | Indent code (4 spaces) |
-| `Shift + Tab` | Remove one level of indentation |
-| `Enter` | Smart auto-indent (adds extra indent after `{`, `[`, `(`) |
+```mermaid
+flowchart LR
+    A["Browser UI<br/>(HTML / CSS / Vanilla JS)"] -->|"PUT /api/file<br/>(Auto-Save)"| B["Local Node.js Server<br/>server/server.js"]
+    A -->|"POST /api/run<br/>(Run / Ctrl+Enter)"| B
+    B -->|"Reads / Writes"| C[("questions/**/*.js<br/>data/progress.json")]
+    B -->|"child_process.spawn()<br/>shell: false • 5s timeout"| D["Node.js Process"]
+    D -->|"stdout / stderr / exit code"| A
+```
 
 ---
 
-## 5. Folder Structure
+## ⌨️ Keyboard Shortcuts
+
+| Shortcut (Windows / Linux) | Shortcut (macOS) | Action |
+| :--- | :--- | :--- |
+| <kbd>Ctrl</kbd> + <kbd>Enter</kbd> | <kbd>Cmd</kbd> + <kbd>Enter</kbd> | Save and **Run** the active file |
+| <kbd>Ctrl</kbd> + <kbd>S</kbd> | <kbd>Cmd</kbd> + <kbd>S</kbd> | **Save** the active file |
+| <kbd>Tab</kbd> | <kbd>Tab</kbd> | Indent selection / line (4 spaces) |
+| <kbd>Shift</kbd> + <kbd>Tab</kbd> | <kbd>Shift</kbd> + <kbd>Tab</kbd> | Outdent selection / line |
+| <kbd>Enter</kbd> | <kbd>Enter</kbd> | Auto-indent after `{`, `[`, `(` |
+
+---
+
+## 📁 Project Structure
 
 ```text
 town_js/
-├── index.html          # Main web page layout
+├── index.html          # Minimal workspace layout & modals
 ├── css/
-│   └── style.css       # VS Code-inspired dark theme styling
+│   └── style.css       # VS Code-inspired dark theme
 ├── js/
-│   ├── app.js          # Sidebar, folders, locks, auto-save, Run & Output logic
-│   └── editor.js       # Code editor, line numbers, ES6+ syntax highlighting
+│   ├── app.js          # Recursive tree, locks, counts, auto-save, runner UI
+│   └── editor.js       # Line numbers, ES6+ highlighter, shortcuts
 ├── server/
-│   └── server.js       # Local Node.js server (serves UI + runs your JS files safely)
-├── questions/          # Your personal practice files live here
+│   └── server.js       # Built-in HTTP server + safe Node.js runner
+├── questions/          # Your personal JS practice files
+│   ├── array/
+│   │   └── easy/
 │   └── nested-loop/
 │       ├── easy/       # 01–10
 │       ├── medium/     # 01–10
 │       └── hard/       # 01–10
 ├── data/
-│   └── progress.json   # Remembers your last opened file and locked folders
-├── package.json        # Project info and "npm start" command
-├── .gitignore          # Files Git should ignore
-└── README.md           # This guide
+│   └── progress.json   # Saves lastSelectedFile & lockedFolders
+├── package.json        # Scripts (npm start) & metadata
+├── .gitignore          # Ignored files
+└── README.md           # Documentation
 ```
 
-> Every solution you write is saved as a normal `.js` file inside `questions/`, so you can also open or edit them in VS Code whenever you want.
+<details>
+<summary><strong>📂 View included <code>nested-loop</code> practice files (30 files)</strong></summary>
+
+<br>
+
+| # | Easy (`nested-loop/easy/`) | Medium (`nested-loop/medium/`) | Hard (`nested-loop/hard/`) |
+| :-: | :--- | :--- | :--- |
+| `01` | `01-match-schedule.js` | `01-clean-the-list.js` | `01-exact-budget-streak.js` |
+| `02` | `02-handshakes.js` | `02-vote-count.js` | `02-no-repeat-playlist.js` |
+| `03` | `03-total-sales.js` | `03-common-courses.js` | `03-sorting-cards.js` |
+| `04` | `04-sales-per-shop.js` | `04-leaders.js` | `04-rotate-a-photo.js` |
+| `05` | `05-class-toppers.js` | `05-next-warmer-reading.js` | `05-spiral-walk.js` |
+| `06` | `06-growing-history.js` | `06-bubble-sort.js` | `06-diagonal-groups.js` |
+| `07` | `07-gift-card-pairs.js` | `07-selection-sort.js` | `07-power-failure.js` |
+| `08` | `08-duplicate-roll-number.js` | `08-subject-totals.js` | `08-balanced-trio.js` |
+| `09` | `09-merge-pages.js` | `09-flip-the-report.js` | `09-trapped-rainwater.js` |
+| `10` | `10-cheaper-later.js` | `10-best-profit-streak.js` | `10-largest-square-plot.js` |
+
+</details>
 
 ---
 
-## 6. Common Problems & Easy Fixes
+## 🛠️ Troubleshooting & FAQ
 
-- **OUTPUT says `Offline` / `Server offline` when clicking Run**
-  - Make sure `npm start` is running in your terminal.
-  - Make sure the browser address is **`http://localhost:3000`** (not `file:///...` and not `http://localhost/town_js/`).
+<details>
+<summary><strong>OUTPUT says <code>Offline</code> or <code>Server offline</code> when I click Run</strong></summary>
 
-- **OUTPUT says `(No output. Use console.log() to print results.)`**
-  - Your code ran with zero errors, it just didn't print anything! Add `console.log(...)` to see your answer.
+<br>
 
-- **OUTPUT says `Timed Out`**
-  - Your code ran longer than **5 seconds**. Usually this means an infinite loop (for example, forgetting `i++` inside a `while` loop).
+Make sure `npm start` is running in your terminal and that you opened **`http://localhost:3000`** (not `file:///...` and not an Apache URL like `http://localhost/town_js/`).
 
-- **Error: `EADDRINUSE: address already in use 127.0.0.1:3000`**
-  - Another Town JS server is already running on port `3000`. Either open the existing `http://localhost:3000`, stop the old terminal with `Ctrl + C`, or start on a new port:
-    ```bash
-    PORT=3001 npm start
-    ```
+</details>
 
-- **A new change doesn't show up after updating code**
-  - Restart the server (`Ctrl + C`, then `npm start`) and do a hard refresh in your browser (`Ctrl + Shift + R`).
+<details>
+<summary><strong>OUTPUT says <code>(No output. Use console.log() to print results.)</code></strong></summary>
+
+<br>
+
+Your code ran cleanly with exit code `0`, but nothing was printed. Add `console.log(...)` to display your result.
+
+</details>
+
+<details>
+<summary><strong>OUTPUT says <code>Timed Out</code> after 5 seconds</strong></summary>
+
+<br>
+
+Town JS stops long-running scripts after 5 seconds to protect your machine. Check your loops for missing increments or exit conditions (e.g., forgetting `i++` inside a `while` loop).
+
+</details>
+
+<details>
+<summary><strong>Error: <code>EADDRINUSE: address already in use 127.0.0.1:3000</code></strong></summary>
+
+<br>
+
+Another Town JS server is already using port `3000`. Either open the running instance at `http://localhost:3000`, stop the old terminal with `Ctrl + C`, or start on a different port:
+```bash
+PORT=3001 npm start
+```
+
+</details>
+
+<details>
+<summary><strong>New UI changes aren't showing up after pulling/updating code</strong></summary>
+
+<br>
+
+Restart the Node.js server (`Ctrl + C`, then `npm start`) and press **`Ctrl + Shift + R`** in your browser for a hard refresh.
+
+</details>
 
 ---
 
-## 7. How to Push Your Code to GitHub
+## 🔄 GitHub Workflow
 
-Git is already initialized in this project on the **`main`** branch with an initial commit. To put it on GitHub:
+Whenever you solve new problems or add folders, back up your progress:
 
-1. Go to [GitHub](https://github.com) and create a new **empty** repository (for example: `town-javascript` or `town-js`).
-   *(Do **not** tick "Add a README file" or ".gitignore" on GitHub since this folder already has them.)*
-2. Connect your local folder to GitHub and push:
-   ```bash
-   git remote add origin https://github.com/khanriyaz617/town_js.git
-   git push -u origin main
-   ```
+```bash
+git status
+git add .
+git commit -m "Add new practice solutions"
+git push
+```
 
-> **Tip:** Whenever you solve more questions or make changes, back them up with:
-> ```bash
-> git add .
-> git commit -m "Update practice solutions"
-> git push
-> ```
+<details>
+<summary><strong>Setting up the remote on a fresh local copy?</strong></summary>
 
----
+<br>
 
-## 8. Safety Notes
+```bash
+git remote add origin https://github.com/khanriyaz617/town_js.git
+git push -u origin main
+```
 
-- Designed strictly for **personal local use** — the server only listens on `127.0.0.1` (your own machine).
-- Does **not** use browser `eval()` or shell commands (`shell: false`).
-- Only `.js` and `.mjs` files inside the `questions/` folder can be opened, saved, or executed — path traversal (`../`) is blocked.
+</details>
 
 ---
 
-## License
+## 🔒 Security Notes
 
-MIT
+- **Local-only:** Server binds strictly to `127.0.0.1`.
+- **No `eval()` or shell injection:** Runs files via `child_process.spawn(process.execPath, ..., { shell: false })`.
+- **Strict allowlist:** Only `.js` and `.mjs` files inside `questions/` can be read, edited, created, or executed; path traversal (`../`) and hidden dotfiles are rejected.
+- **Resource guards:** 5-second execution timeout, 256 KB output cap, and 1 MB request body limit.
+
+---
+
+## 📄 License
+
+This project is open source under the **MIT License**.
+
+<div align="center">
+
+Made for focused daily JavaScript practice · **Happy Coding!** 🚀
+
+[⬆ Back to Top](#-town-javascript-town-js)
+
+</div>
