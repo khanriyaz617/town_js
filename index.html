@@ -72,6 +72,7 @@
                             <span>Run</span>
                         </button>
                         <button type="button" id="save-btn" class="btn btn-secondary" title="Save file (Ctrl+S)">Save</button>
+                        <button type="button" id="comment-btn" class="btn btn-ghost" title="Toggle multi-line comment (Ctrl+? or Ctrl+Shift+/)">/* */</button>
                         <button type="button" id="clear-editor-btn" class="btn btn-ghost" title="Clear editor">Clear</button>
                     </div>
                 </div>
@@ -83,7 +84,7 @@
                         <textarea
                             id="code-editor"
                             class="code-editor"
-                            placeholder="// Write your JavaScript (ES6+) code here and press Ctrl+Enter to run"
+                            placeholder="/* Write your question here... */  (Ctrl+? to toggle multi-line comment, Ctrl+Enter to run)"
                             spellcheck="false"
                             autocapitalize="off"
                             autocomplete="off"

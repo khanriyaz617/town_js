@@ -53,6 +53,7 @@
         saveIndicator: document.getElementById("save-indicator"),
         runBtn: document.getElementById("run-btn"),
         saveBtn: document.getElementById("save-btn"),
+        commentBtn: document.getElementById("comment-btn"),
         clearEditorBtn: document.getElementById("clear-editor-btn"),
         statusFile: document.getElementById("status-file"),
         cursorPos: document.getElementById("cursor-pos"),
@@ -776,6 +777,7 @@
     // ── Events ───────────────────────────────────────────────────────────────
     el.runBtn.addEventListener("click", runCurrentFile);
     el.saveBtn.addEventListener("click", () => saveCurrentFile(true));
+    el.commentBtn.addEventListener("click", () => editor.toggleBlockComment());
     el.clearConsoleBtn.addEventListener("click", resetConsole);
     el.clearEditorBtn.addEventListener("click", () => {
         if (!state.activePath) return;

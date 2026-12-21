@@ -18,6 +18,13 @@ const MAX_BODY_BYTES = 1024 * 1024;
 const DIFFICULTIES = ["easy", "medium", "hard"];
 const DIFFICULTY_ORDER = new Map([["easy", 0], ["medium", 1], ["hard", 2]]);
 const ALLOWED_EXTS = new Set([".js", ".mjs"]);
+const DEFAULT_FILE_HEADER = `/*
+Write your question here...
+Input:
+Output:
+*/
+
+`;
 
 const STATIC_FILES = new Map([
     ["/", { file: path.resolve(ROOT_DIR, "index.html"), type: "text/html; charset=utf-8" }],
@@ -563,14 +570,14 @@ const server = http.createServer(async (req, res) => {
             }
 
             fs.mkdirSync(path.dirname(target.absolutePath), { recursive: true });
-            fs.writeFileSync(target.absolutePath, "", "utf8");
+            fs.writeFileSync(target.absolutePath, DEFAULT_FILE_HEADER, "utf8");
             sendJson(res, 201, {
                 created: true,
                 relPath: target.relPath,
                 name: fileName,
                 folder: folderRel,
                 number: nextNum,
-                code: ""
+                code: DEFAULT_FILE_HEADER
             });
             return;
         }
