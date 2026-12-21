@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Town JavaScript (`Town JS`)
+# ⚡ [{(Town JS)}]
 
 ### Minimal, Zero-Dependency Local JavaScript (ES6+) Compiler & DSA Practice Workbench
 
