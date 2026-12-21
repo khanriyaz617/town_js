@@ -1,5 +1,9 @@
 # Town JavaScript (Town JS)
 
+> A minimal, zero-dependency local JavaScript (ES6+) compiler and DSA practice workbench built with HTML, CSS, Vanilla JS, and Node.js — featuring topic/difficulty folders, auto-numbered files, folder locking, auto-save, and live output.
+
+**Tags:** `javascript` `nodejs` `dsa` `es6` `vanilla-js` `code-editor` `practice` `compiler`
+
 **Town JavaScript** (**Town JS** in short) is a simple, personal **local JavaScript compiler and DSA practice workbench** that runs right on your computer.
 
 It is built using **only**:
@@ -254,7 +258,7 @@ Git is already initialized in this project on the **`main`** branch with an init
    *(Do **not** tick "Add a README file" or ".gitignore" on GitHub since this folder already has them.)*
 2. Connect your local folder to GitHub and push:
    ```bash
-   git remote add origin https://github.com/<your-username>/<your-repo-name>.git
+   git remote add origin https://github.com/khanriyaz617/town_js.git
    git push -u origin main
    ```
 
@@ -267,8 +271,8 @@ Git is already initialized in this project on the **`main`** branch with an init
 
 ### Installing later on another computer
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/khanriyaz617/town_js.git
+cd town_js
 npm install
 npm start
 ```
