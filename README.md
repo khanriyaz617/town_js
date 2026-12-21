@@ -48,11 +48,11 @@ If not, download and install the LTS version from [https://nodejs.org/](https://
 
 Follow these 4 simple steps:
 
-### Step 1: Open the project folder in your terminal
+### Step 1: Clone the repository
 ```bash
-cd /var/www/html/town_js
+git clone https://github.com/khanriyaz617/town_js.git
+cd town_js
 ```
-*(If you downloaded or cloned it somewhere else, replace that path with your folder location.)*
 
 ### Step 2: Run `npm install`
 ```bash
@@ -67,7 +67,7 @@ npm start
 You should see:
 ```text
 Town JS running at http://localhost:3000 (Node.js v18.20.4)
-Questions directory: /var/www/html/town_js/questions
+Questions directory: <path-to>/town_js/questions
 ```
 
 ### Step 4: Open it in your browser
@@ -268,14 +268,6 @@ Git is already initialized in this project on the **`main`** branch with an init
 > git commit -m "Update practice solutions"
 > git push
 > ```
-
-### Installing later on another computer
-```bash
-git clone https://github.com/khanriyaz617/town_js.git
-cd town_js
-npm install
-npm start
-```
 
 ---
 
